@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steinbeck's Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>The World of John Steinbeck</h1>
+        <button id="theme-toggle">Toggle Reading Mode</button>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#biography">The Author</a></li>
+            <li><a href="#novels">Major Works</a></li>
+            <li><a href="#poll">Reader Poll</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <article id="biography" class="content-section">
+            <h2>The Voice of the Dust Bowl</h2>
+            <div class="bio-container">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/John_Steinbeck_1962.jpg/440px-John_Steinbeck_1962.jpg" 
+                     alt="Portrait of John Steinbeck from 1962" 
+                     class="profile-img">
+                <p>
+                    John Steinbeck (1902–1968) was an American author and winner of the Nobel Prize in Literature. 
+                    Known for his realistic and imaginative writings he often captures the struggle of the working class 
+                    during the Great Depression while also commenting on faith, religion, grief, and overcoming generational trama.
+                </p>
+            </div>
+        </article>
+
+        <section id="novels" class="content-section">
+            <h2>Novels</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3>The Grapes of Wrath</h3>
+                    <p>the Joad family migrates west of Oklahoma to California looking for work but soon dicover California wasn't the heaven they believed it was.</p>
+                </div>
+                <div class="card">
+                    <h3>Of Mice and Men</h3>
+                    <p>The tragic tale of George and Lennie ranch workers dreaming of one day owning land.</p>
+                </div>
+                <div class="card">
+                    <h3>East of Eden</h3>
+                    <p>An epic spanning several generations with many allusions to the book of Genesis.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="poll" class="content-section">
+            <h2>Readers Poll</h2>
+            <p>Which of these novels is your favorite</p>
+            
+            <form id="vote-form">
+                <label for="book-select">Choose your favorite book:</label>
+                <select id="book-select" name="book">
+                    <option value="The Grapes of Wrath">The Grapes of Wrath</option>
+                    <option value="Of Mice and Men">Of Mice and Men</option>
+                    <option value="East of Eden">East of Eden</option>
+                    <option value="The Pearl">The Pearl</option>
+                </select>
+                <button type="submit" class="btn">Submit Vote</button>
+            </form>
+            
+            <div id="result-message"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; John Steinbeck</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
